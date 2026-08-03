@@ -2,6 +2,10 @@
 
 A modern, responsive developer portfolio built with **React**, **TypeScript**, and **Framer Motion** to showcase my projects, technical skills, internships, certifications, and professional journey.
 
+## Live Demo
+
+🔗 https://yashvi-portfolio-one.vercel.app/
+
 ##  Features
 
 - Modern responsive UI
